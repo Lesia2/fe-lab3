@@ -1,0 +1,66 @@
+body {
+    background-color: #c0c0c0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#container {
+    width: 70%;
+    margin: 40px auto;
+    padding: 50px 0;
+    background-color: #fafeff;
+}
+
+/* усі блоки центруємо по тексту */
+#left, #top, #main, #bottom-text, #bottom-img {
+    text-align: center;
+}
+
+/* ліва колонка з картинкою - 30% ширини */
+#left {
+    float: left;
+    width: 30%;
+    height: 420px;
+    line-height: 420px;
+    background-color: #98f9b4;
+}
+
+/* права колонка - решта 70% */
+#right {
+    float: left;
+    width: 70%;
+}
+
+#top {
+    height: 50px;
+    line-height: 50px;
+    background-color: #74d7f2;
+}
+
+#main {
+    height: 370px;
+    line-height: 370px;
+    background-color: #f7f597;
+}
+
+/* нижній рядок: текст 70% + картинка 30% */
+#bottom-text {
+    float: left;
+    width: 70%;
+    height: 50px;
+    line-height: 50px;
+    background-color: #f7e0b0;
+}
+
+#bottom-img {
+    float: left;
+    width: 30%;
+    height: 50px;
+    line-height: 50px;
+    background-color: #ef94ef;
+}
+
+/* скасовує обтікання, щоб наступні блоки не "налазили" */
+.clear {
+    clear: both;
+}
